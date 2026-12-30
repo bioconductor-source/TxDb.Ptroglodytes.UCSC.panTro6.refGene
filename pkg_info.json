@@ -1,0 +1,8 @@
+{
+  "filename": "TxDb.Ptroglodytes.UCSC.panTro6.refGene_3.10.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "TxDb.Ptroglodytes.UCSC.panTro6.refGene",
+  "source_ver": "src/contrib/TxDb.Ptroglodytes.UCSC.panTro6.refGene_3.10.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/TxDb.Ptroglodytes.UCSC.panTro6.refGene_3.10.0.tar.gz",
+  "version": "3.10.0"
+}
